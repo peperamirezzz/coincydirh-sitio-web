@@ -27,8 +27,7 @@ PENDIENTES ANTES DE PUBLICAR
 [ ] Aviso de privacidad: ya tiene razón social, domicilio y correo; pedir revisión legal.
 [ ] Foto de Lourdes: guardar como assets/img/lourdes.jpg y activar la línea indicada
     en quienes-somos/index.html (busca "lourdes.jpg").
-[ ] Logo: hoy se carga desde coincydirh.com/wp-content/uploads/2025/07/LogoCYD_color_alpha.png.
-    Antes de borrar WordPress, copiar ese archivo a assets/img/ y cambiar la ruta.
+[x] Logo nuevo (opción 2 "Coincidir") incluido en assets/img/brand/ en SVG y PNG.
 [ ] Fotos (Unsplash) y videos (Pexels) son de bancos libres y se cargan desde sus
     servidores. Si tienen fotos reales de sus cursos y clientes, conviene reemplazarlas.
 [ ] Confirmar qué Estándares de Competencia (EC) evalúan para mencionarlos por nombre
