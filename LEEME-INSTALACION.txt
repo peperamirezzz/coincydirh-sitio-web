@@ -1,0 +1,43 @@
+SITIO WEB COINCYDIRH — GUÍA RÁPIDA
+====================================
+
+CÓMO SUBIRLO A TU HOSTING (Hostinger, cPanel, GoDaddy, etc.)
+1. Haz respaldo del sitio actual (WordPress) antes de reemplazarlo.
+2. Entra al Administrador de archivos de tu hosting y abre la carpeta public_html.
+3. Sube TODO el contenido de esta carpeta (no la carpeta en sí) a public_html,
+   incluido el archivo oculto .htaccess.
+4. Abre https://www.coincydirh.com y revisa que cargue.
+5. En Google Search Console, envía el sitemap: https://www.coincydirh.com/sitemap.xml
+
+Para verlo antes en tu computadora: abre index.html con doble clic.
+
+URLS CONSERVADAS (para no perder posicionamiento)
+/quienes-somos/  /servicios/  /blog/  /contacto/  y los 4 artículos del blog
+mantienen exactamente la misma dirección que en el sitio actual.
+
+PÁGINAS NUEVAS PARA SEO
+/servicios/consultoria-organizacional/
+/servicios/headhunting-reclutamiento-especializado/
+/servicios/certificacion-de-competencias-conocer/
+/servicios/capacitacion-empresarial/
+/consultoria-recursos-humanos-cdmx-edomex/
+/aviso-de-privacidad/
+
+PENDIENTES ANTES DE PUBLICAR
+[ ] Aviso de privacidad: completar razón social, domicilio y correo (marcados en amarillo).
+[ ] Foto de Lourdes: guardar como assets/img/lourdes.jpg y activar la línea indicada
+    en quienes-somos/index.html (busca "lourdes.jpg").
+[ ] Logo oficial: si tienen su logo, reemplazar assets/img/logo.svg y favicon.svg.
+[ ] Correo de contacto: el sitio actual lo oculta; si quieren mostrarlo, agréguenlo
+    en el footer y la página de contacto.
+[ ] Confirmar qué Estándares de Competencia (EC) evalúan para mencionarlos por nombre
+    (mejora mucho el SEO: "certificación EC0217", "EC0301", etc.).
+[ ] Dar de alta / actualizar el Perfil de Empresa de Google (Google Business Profile).
+
+EL FORMULARIO
+El formulario de contacto abre WhatsApp (55 1800 5435) con el mensaje ya redactado.
+No requiere servidor ni configuración.
+
+PARA EDITAR TEXTOS
+Cada página es un archivo index.html dentro de su carpeta. Se edita con cualquier
+editor de texto (VS Code, Bloc de notas). Colores y estilos: assets/css/style.css
