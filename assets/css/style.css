@@ -89,7 +89,7 @@ body.loaded .curtain{transform:translateY(-100%)}
 .header.hide{transform:translateY(-100%)}
 .logo{display:flex;align-items:center;gap:12px;color:var(--ivory)}
 .logo-mark{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 6px 18px -6px rgba(0,0,0,.45);transition:transform .6s var(--ease)}
-.logo-mark img{width:112%;height:112%;max-width:none;object-fit:contain}
+.logo-mark img{width:96%;height:96%;max-width:none;object-fit:contain}
 .logo:hover .logo-mark{transform:rotate(-12deg)}
 .header.scrolled .logo-mark{width:46px;height:46px}
 .logo-badge{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 6px 20px -8px rgba(0,0,0,.5);transition:transform .5s var(--ease)}
