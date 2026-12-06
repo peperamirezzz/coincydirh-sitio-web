@@ -24,12 +24,13 @@ PÁGINAS NUEVAS PARA SEO
 /aviso-de-privacidad/
 
 PENDIENTES ANTES DE PUBLICAR
-[ ] Aviso de privacidad: completar razón social, domicilio y correo (marcados en amarillo).
+[ ] Aviso de privacidad: ya tiene razón social, domicilio y correo; pedir revisión legal.
 [ ] Foto de Lourdes: guardar como assets/img/lourdes.jpg y activar la línea indicada
     en quienes-somos/index.html (busca "lourdes.jpg").
-[ ] Logo oficial: si tienen su logo, reemplazar assets/img/logo.svg y favicon.svg.
-[ ] Correo de contacto: el sitio actual lo oculta; si quieren mostrarlo, agréguenlo
-    en el footer y la página de contacto.
+[ ] Logo: hoy se carga desde coincydirh.com/wp-content/uploads/2025/07/LogoCYD_color_alpha.png.
+    Antes de borrar WordPress, copiar ese archivo a assets/img/ y cambiar la ruta.
+[ ] Fotos (Unsplash) y videos (Pexels) son de bancos libres y se cargan desde sus
+    servidores. Si tienen fotos reales de sus cursos y clientes, conviene reemplazarlas.
 [ ] Confirmar qué Estándares de Competencia (EC) evalúan para mencionarlos por nombre
     (mejora mucho el SEO: "certificación EC0217", "EC0301", etc.).
 [ ] Dar de alta / actualizar el Perfil de Empresa de Google (Google Business Profile).
